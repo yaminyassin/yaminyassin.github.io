@@ -1,0 +1,1 @@
+function e(e,t,n=60){let r=0,i=performance.now(),a=0,o=1e3/n,s=n=>{for(a+=Math.min(n-i,100),i=n;a>=o;)e(),a-=o;t(),r=requestAnimationFrame(s)};return r=requestAnimationFrame(s),()=>cancelAnimationFrame(r)}export{e as t};
