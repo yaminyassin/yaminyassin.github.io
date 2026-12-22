@@ -14,16 +14,25 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:title" content="Yamin Yassin, mobile engineer" />
     <meta property="og:description" content="Co-builder of Hifz, a live judging platform. Climb the tower, then play the arcade on the roof." />
-    <meta name="theme-color" content="#f9b98e" />
+    <meta name="theme-color" content="#7cc7ea" />
+    <script>
+      // Before the first paint, so a dark page never flashes light. src/time.ts takes over from here.
+      (() => {
+        let side = null;
+        try { side = localStorage.getItem("yy-time"); } catch {}
+        const dark = side === "night" || (side !== "day" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-    <script type="module" crossorigin src="./assets/index-DDr5roLX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-5TY5OJ20.css">
+    <script type="module" crossorigin src="./assets/index-B6lfAklJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B9S0Ge9D.css">
   </head>
   <body>
     <a class="skip" href="#isel">Skip to the work</a>
     <canvas id="world" aria-hidden="true"></canvas>
     <main>
-  <section class="floor" id="lobby" data-ink="dark" aria-label="Lobby">
+  <section class="floor" id="lobby" aria-label="Lobby">
     <div class="pin"><div class="copy hero">
     <h1 aria-label="Yamin Yassin"><span class="word" aria-hidden="true"><span class="ch">Y</span><span class="ch">a</span><span class="ch">m</span><span class="ch">i</span><span class="ch">n</span></span><span class="word" aria-hidden="true"><span class="ch">Y</span><span class="ch">a</span><span class="ch">s</span><span class="ch">s</span><span class="ch">i</span><span class="ch">n</span></span></h1>
     <p class="lead">I'm a senior mobile engineer in Lisbon. I co-built Hifz, a live judging platform used internationally in Quran memorisation competitions.</p>
@@ -33,7 +42,7 @@
     </div>
     <p class="aside">Each floor is a chapter of my work.<br /><a href="#arcade">The games are on the roof.</a></p></div></div>
   </section>
-  <section class="floor" id="isel" data-ink="dark" aria-label="ISEL">
+  <section class="floor" id="isel" aria-label="ISEL">
     <div class="pin"><div class="copy">
     <h2>Seven years at ISEL</h2>
     <p class="when">2017 to 2024</p>
@@ -42,7 +51,7 @@
     <ul class="points"><li>Built a key-value store spread across cloud servers, which stay in agreement through a consensus algorithm.</li><li>Built a content management system for photos, video and audio.</li><li>Cambridge English C1 Advanced, with a score of 186.</li></ul>
     <p class="links"><a class="link" href="https://github.com/yaminyassin/Server" target="_blank" rel="noopener">Key-value store code</a></p></div></div>
   </section>
-  <section class="floor playable" id="parking" data-ink="dark" aria-label="Parking">
+  <section class="floor playable" id="parking" aria-label="Parking">
     <div class="pin"><div class="copy">
     <h2>A car park that counts itself</h2>
     <p class="when">2020</p>
@@ -55,7 +64,7 @@
     <ul class="points"><li>Made with a peer for the Oeiras Valley competition, and presented at the 2020 Oeiras Valley Award.</li><li>Mask R-CNN in Python, an Ionic app, live data and route planning.</li></ul>
     <p class="links"><a class="link" href="https://github.com/yaminyassin/parking-app" target="_blank" rel="noopener">Detector code</a><a class="link" href="https://github.com/yaminyassin/ionicApp" target="_blank" rel="noopener">App code</a></p></div></div>
   </section>
-  <section class="floor" id="bcp" data-ink="dark" aria-label="Millennium bcp">
+  <section class="floor" id="bcp" aria-label="Millennium bcp">
     <div class="pin"><div class="copy">
     <h2>Four years inside a bank</h2>
     <p class="when">2021 to 2025</p>
@@ -64,7 +73,7 @@
     <ul class="points"><li>Delivered more than five major projects from start to finish.</li><li>Ran code reviews across the frontend teams and mentored junior developers.</li><li>Helped modernise the frontend stack, from state management to component architecture.</li></ul>
     <p class="links"><a class="link" href="https://www.millenniumbcp.pt/en/institutional/best-digital-bank-2024-global-finance" target="_blank" rel="noopener">Best Digital Bank 2024</a><a class="link" href="https://www.millenniumbcp.pt/en/institutional/best-digital-bank-2025-global-finance" target="_blank" rel="noopener">Best Digital Bank 2025</a></p></div></div>
   </section>
-  <section class="floor" id="voice" data-ink="dark" aria-label="Voice lab">
+  <section class="floor" id="voice" aria-label="Voice lab">
     <div class="pin"><div class="copy">
     <h2>Looking for ALS in a voice</h2>
     <p class="when">2022</p>
@@ -73,7 +82,7 @@
     <ul class="points"><li>A Flutter app records the speech.</li><li>A Python server splits it into frequencies, then measures the peaks in three bands and the slopes between them.</li></ul>
     <p class="links"><a class="link" href="https://github.com/yaminyassin/asl_bulbar_server" target="_blank" rel="noopener">Analysis code</a><a class="link" href="https://github.com/yaminyassin/asl_bulbar_app" target="_blank" rel="noopener">App code</a></p></div></div>
   </section>
-  <section class="floor playable" id="musik3dar" data-ink="dark" aria-label="Musik3DAR">
+  <section class="floor playable" id="musik3dar" aria-label="Musik3DAR">
     <div class="pin"><div class="copy">
     <h2>An orchestra in your living room</h2>
     
@@ -88,7 +97,7 @@
     <ul class="points"><li>Uses a LiDAR camera to estimate how your room sounds.</li><li>Shows which way the sound of each instrument travels.</li><li>Made in Unity, and presented at the 4th Stereoscopic and Immersive Media conference.</li></ul>
     </div></div>
   </section>
-  <section class="floor playable" id="hifz" data-ink="dark" aria-label="Hifz judging">
+  <section class="floor playable" id="hifz" aria-label="Hifz judging">
     <div class="pin"><div class="copy">
     <h2>Hifz, my proudest work</h2>
     <p class="when">2024 to now</p>
@@ -104,7 +113,7 @@
     <ul class="points"><li>It is used internationally, and it helps the community in a meaningful way.</li><li>Judges score each recitation while the audience follows along on the big screen and online.</li><li>Each event sets its own scoring rules. Made with React, TanStack and Firestore.</li></ul>
     <p class="links"><a class="link" href="https://www.youtube.com/watch?v=H-i8WIRzfac" target="_blank" rel="noopener">Watch the demo</a><a class="link" href="https://github.com/yaminyassin/fip-hifz" target="_blank" rel="noopener">Code</a></p></div></div>
   </section>
-  <section class="floor playable" id="constellation" data-ink="dark" aria-label="Constellation">
+  <section class="floor playable" id="constellation" aria-label="Constellation">
     <div class="pin"><div class="copy">
     <h2>From 20 seconds to 3</h2>
     <p class="when">2025 to now</p>
@@ -118,7 +127,7 @@
     <ul class="points"><li>Leading the move of a web design system to web and native. Half of it was done in under a month.</li><li>Leading a team of three that is moving a .NET MAUI app to React Native.</li></ul>
     </div></div>
   </section>
-  <section class="floor" id="opensource" data-ink="light" aria-label="Open source">
+  <section class="floor" id="opensource" aria-label="Open source">
     <div class="pin"><div class="copy">
     <h2>Code inside React Native</h2>
     <p class="when">2026</p>
@@ -130,7 +139,7 @@
     
     </div></div>
   </section>
-  <section class="floor" id="storage" data-ink="light" aria-label="Storage">
+  <section class="floor" id="storage" aria-label="Storage">
     <div class="pin"><div class="copy">
     <h2>The storage room</h2>
     
@@ -142,7 +151,7 @@
     
     </div></div>
   </section>
-  <section class="floor" id="arcade" data-ink="light" aria-label="Arcade">
+  <section class="floor" id="arcade" aria-label="Arcade">
     <div class="pin"><div class="copy">
     <h2>The rooftop arcade</h2>
     
@@ -154,7 +163,7 @@
     
     </div></div>
   </section>
-  <section class="floor" id="next" data-ink="light" aria-label="Contact">
+  <section class="floor" id="next" aria-label="Contact">
     <div class="pin"><div class="copy">
     <h2>The next floor is empty</h2>
     
@@ -170,6 +179,12 @@
   </section></main>
     <button id="lift-toggle" type="button" aria-expanded="false" aria-controls="lift">Lobby</button>
     <nav id="lift" aria-label="Floors"><a href="#next" data-lift="11" class="star" aria-label="Contact"><span>Contact</span><b>11</b></a><a href="#arcade" data-lift="10" aria-label="Arcade"><span>Arcade</span><b>10</b></a><a href="#storage" data-lift="9" aria-label="Storage"><span>Storage</span><b>9</b></a><a href="#opensource" data-lift="8" class="star" aria-label="Open source"><span>React Native</span><b>8</b></a><a href="#constellation" data-lift="7" class="star" aria-label="Constellation"><span>20 s to 3 s</span><b>7</b></a><a href="#hifz" data-lift="6" class="star" aria-label="Hifz judging"><span>Hifz</span><b>6</b></a><a href="#musik3dar" data-lift="5" aria-label="Musik3DAR"><span>Musik3DAR</span><b>5</b></a><a href="#voice" data-lift="4" aria-label="Voice lab"><span>Voice lab</span><b>4</b></a><a href="#bcp" data-lift="3" aria-label="Millennium bcp"><span>Millennium bcp</span><b>3</b></a><a href="#parking" data-lift="2" aria-label="Parking"><span>Parking</span><b>2</b></a><a href="#isel" data-lift="1" aria-label="ISEL"><span>ISEL</span><b>1</b></a><a href="#lobby" data-lift="0" aria-label="Lobby"><span>Lobby</span><b>L</b></a></nav>
+    <div id="dial" role="group" aria-label="Time of day">
+      <span id="weather" aria-hidden="true"></span>
+      <button type="button" data-time="day" aria-label="Day, light theme" title="Day"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6" fill="currentColor" /><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2.1 2.1M16.9 16.9 19 19M19 5l-2.1 2.1M7.1 16.9 5 19" /></svg></button>
+      <button type="button" data-time="night" aria-label="Night, dark theme" title="Night"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.4 8.4 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2Z" fill="currentColor" /></svg></button>
+      <button type="button" data-time="cycle" aria-label="Let day and night pass" title="Let time pass"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 13.5A7.6 7.6 0 0 0 18 17M19.5 10.5A7.6 7.6 0 0 0 6 7" /><path d="M18.6 21v-4.4h-4.4M5.4 3v4.4h4.4" /></svg></button>
+    </div>
     <button id="sound" type="button" aria-pressed="true">Sound on</button>
     <dialog id="game" aria-labelledby="game-name">
       <header>
